@@ -42,7 +42,12 @@ python3 verify_all.py
 
 - [复现实验](REPRODUCE.md)、[种子与计时](evidence/discovery.csv)、[局部枚举结果](evidence/experiments.txt)、[矢量图](docs/figures)。
 - [英文 LaTeX 源码](report/note.tex)、[参考文献](report/references.bib)、[图表生成程序](src/tools/figures.py)。
-- OpenAI Codex 参与了算法设计、编程、搜索、证明、复核、制图和写作，主要记录模型为 GPT-6.3 Astra。多次独立 AI 复核尚未经人类同行评审。
+
+## 作者与贡献
+
+**Hazenix** · 中南大学 · [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)
+
+Hazenix 负责选题、提出初始研究思路和指导研究方向。OpenAI Codex 设计算法、编写并运行搜索程序、推导证明、编写验证器、查阅文献、制图和撰写修订文稿，主要记录模型为 GPT-6.3 Astra。多个 AI 代理分别复核了研究结果，尚未经人类同行评审。
 
 [软件与数据引用](CITATION.cff) · [版本下载](https://github.com/Hazenix/no-four-on-a-circle/releases) · [许可说明](LICENSING.md) · [来源与署名](NOTICE.md)
 

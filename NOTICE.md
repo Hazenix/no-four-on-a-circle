@@ -30,4 +30,8 @@ The adapted row was also present in an earlier training pool. Some later explora
 
 The project includes the specific search sources used for the three runs and separately written verification programs. The point diagrams and browser data were generated from the included coordinate lists. No third-party figure, external font file or web library is bundled with the viewer. Compilers, Python, Tectonic, the optional Sharp and Playwright packages, and the CI checkout action are external tools. The [bibliography](report/references.bib) credits prior mathematical results and search approaches.
 
-OpenAI Codex, with GPT-6.3 Astra as the primary recorded model, contributed to programming, experiments, mathematical reasoning, verification, literature review, figures and drafting. Hazenix is the public project account. The accompanying note is a project report without an individual byline. Neither the comparison platform nor the cited researchers reviewed or endorsed these results as part of this project.
+## Author and contributions
+
+Hazenix (Central South University, [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)) chose the problem, proposed the initial approach and guided the research. The [original v1.0.0 release](https://github.com/Hazenix/no-four-on-a-circle/releases/tag/v1.0.0) credited the project account and included a research note without an individual byline.
+
+OpenAI Codex, with GPT-6.3 Astra as the primary recorded model, designed, implemented and ran the searches, developed proof arguments, wrote the verification programs, checked sources, prepared the figures and drafted and revised the text. Separate AI agents reviewed the work. Neither the comparison platform nor the cited researchers reviewed or endorsed these results as part of this project.

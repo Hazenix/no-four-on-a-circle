@@ -1,6 +1,8 @@
 # Erdős–Purdy 方格问题的三个有限下界
 
-[Hazenix/no-four-on-a-circle](https://github.com/Hazenix/no-four-on-a-circle) 项目报告，1.0.0 版，2026 年 12 月 29 日。与[英文研究短稿](note.pdf)和[坐标附录](coords.tex)配套。
+**Hazenix** · 中南大学 · [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)
+
+[Hazenix/no-four-on-a-circle](https://github.com/Hazenix/no-four-on-a-circle) 项目报告，1.0.1 版，2026 年 12 月 29 日。与[英文研究短稿](note.pdf)和[坐标附录](coords.tex)配套。
 
 ## 结果
 
@@ -86,4 +88,6 @@ $$
 
 接下来最值得检验的是，能否构造一个随棋盘增长的例子族，使最少击中点数和最近等大小修复距离持续分离。算法方面，可用未参与训练的同批前态，固定 CPU 时间，分别关闭共现评分、使用频次和三对删除，统计成功次数与每次耗时。
 
-OpenAI Codex 参与算法、计算、证明推导、检查、查新、制图和写作，主要记录模型为 GPT-6.3 Astra。独立 AI 审查不等同于人类同行评审。
+## 作者贡献与 AI 使用说明
+
+Hazenix 负责选题、提出初始研究思路和指导研究方向。OpenAI Codex 设计算法、编写并运行搜索程序、推导证明、编写验证器、查阅文献、制图和撰写修订文稿，主要记录模型为 GPT-6.3 Astra。多个 AI 代理分别复核了数学论证、程序实现和已有研究。本文尚未经人类同行评审。

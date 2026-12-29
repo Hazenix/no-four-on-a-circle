@@ -44,7 +44,12 @@ The walk moves pairs related by $(x,y)\mapsto(n-1-x,n-1-y)$. It groups forbidden
 
 - [English note](report/note.pdf), [LaTeX](report/note.tex), [BibTeX](report/references.bib), [Chinese report](report/research.zh-CN.md) and [Chinese introduction](report/intro.zh-CN.md).
 - [Seeds and benchmark](evidence/discovery.csv), [local enumeration](evidence/experiments.txt), [vector plates](docs/figures) and [figure generator](src/tools/figures.py).
-- OpenAI Codex, with GPT-6.3 Astra as the primary recorded model, assisted with search design, execution, proof work, verification, writing and revision. Separate AI reviews do not constitute human peer review.
+
+## Author and contributions
+
+**Hazenix** · Central South University · [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)
+
+Hazenix chose the problem, proposed the initial approach and guided the research. OpenAI Codex (primary recorded model GPT-6.3 Astra) designed, implemented and ran the searches, developed proof arguments, wrote the verifiers, checked the literature, prepared the figures and drafted and revised the text. Separate AI agents reviewed the work. It has not undergone human peer review.
 
 [Cite the software and data](CITATION.cff) · [Release files](https://github.com/Hazenix/no-four-on-a-circle/releases) · [Licensing](LICENSING.md) · [Credits](NOTICE.md)
 

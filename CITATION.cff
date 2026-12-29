@@ -1,13 +1,15 @@
 cff-version: 1.2.0
-message: "Cite this software and data release using the project attribution below. See LICENSING.md for the separate terms for software and research material."
+message: "Cite this software and data release using the author and version below. See LICENSING.md for the separate terms for software and research material."
 title: "No four on a circle or a line: three lattice certificates and their search programs"
 type: software
 authors:
-  - name: "Hazenix"
-version: "1.0.0"
+  - family-names: "Hazenix"
+    affiliation: "Central South University"
+    orcid: "https://orcid.org/0009-0004-4953-1512"
+version: "1.0.1"
 date-released: "2026-12-29"
 repository-code: "https://github.com/Hazenix/no-four-on-a-circle"
-url: "https://github.com/Hazenix/no-four-on-a-circle/releases/tag/v1.0.0"
+url: "https://github.com/Hazenix/no-four-on-a-circle/releases/tag/v1.0.1"
 license:
   - MIT
   - CC-BY-4.0
