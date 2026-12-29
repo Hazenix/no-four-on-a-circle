@@ -4,6 +4,8 @@
 
 [Hazenix/no-four-on-a-circle](https://github.com/Hazenix/no-four-on-a-circle) 项目报告，1.0.1 版，2026 年 12 月 29 日。与[英文研究短稿](note.pdf)和[坐标附录](coords.tex)配套。
 
+复现实验所用的软件与数据见 Zenodo 的 [v1.0.1 存档](https://doi.org/10.5281/zenodo.25746756)，版本 DOI 为 `10.5281/zenodo.25746756`。
+
 ## 结果
 
 令 $G_n=\{0,\ldots,n-1\}^2$。称 $S\subseteq G_n$ 合法，当且仅当任意实圆和直线都至多经过其中三个点。点数最大值记为 $f(n)$。圆心、半径无需为整数。三点共线可以保留。

@@ -42,6 +42,7 @@ The walk moves pairs related by $(x,y)\mapsto(n-1-x,n-1-y)$. It groups forbidden
 
 ## Research files
 
+- MinMax Arena solver notes for [32 × 32](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-2a69ffd2-90a9-4d03-a3f5-8853fac2cdb4), [33 × 33](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-517563a4-4304-4cd9-8895-573944576bef) and [48 × 48](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-d64b3aae-8e2a-47f0-841c-8c2b26a6ee41).
 - [English note](report/note.pdf), [LaTeX](report/note.tex), [BibTeX](report/references.bib), [Chinese report](report/research.zh-CN.md) and [Chinese introduction](report/intro.zh-CN.md).
 - [Seeds and benchmark](evidence/discovery.csv), [local enumeration](evidence/experiments.txt), [vector plates](docs/figures) and [figure generator](src/tools/figures.py).
 
@@ -50,6 +51,8 @@ The walk moves pairs related by $(x,y)\mapsto(n-1-x,n-1-y)$. It groups forbidden
 **Hazenix** · Central South University · [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)
 
 Hazenix chose the problem, proposed the initial approach and guided the research. OpenAI Codex (primary recorded model GPT-6.3 Astra) designed, implemented and ran the searches, developed proof arguments, wrote the verifiers, checked the literature, prepared the figures and drafted and revised the text. Separate AI agents reviewed the work. It has not undergone human peer review.
+
+The software and data for v1.0.1 are archived on Zenodo at [10.5281/zenodo.25746756](https://doi.org/10.5281/zenodo.25746756). The archive preserves all five release files, including the original research note.
 
 [Cite the software and data](CITATION.cff) · [Release files](https://github.com/Hazenix/no-four-on-a-circle/releases) · [Licensing](LICENSING.md) · [Credits](NOTICE.md)
 

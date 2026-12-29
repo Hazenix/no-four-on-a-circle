@@ -36,6 +36,8 @@ python3 verify_all.py
 
 ## 方法与复现
 
+MinMax Arena 求解说明见 [32 阶](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-2a69ffd2-90a9-4d03-a3f5-8853fac2cdb4)、[33 阶](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-517563a4-4304-4cd9-8895-573944576bef)和 [48 阶](https://minmaxarena.com/en/problems/no-four-on-a-circle/threads/thr-d64b3aae-8e2a-47f0-841c-8c2b26a6ee41)。
+
 搜索把 $(x,y)$ 和 $(n-1-x,n-1-y)$ 配成一对，按违规四元组的半转轨道计分，增量更新一次交换的代价。[32、33 阶](src/search/packed)低分时检查替换一对或两对点的可能性。[48 阶](src/search/v19)允许删三对再逐点回填，用 2,906 个不合法样本中的共现次数处理同分选择。其中一行改编自 joegun 的站内答案，详见[来源与署名](NOTICE.md)。
 
 [Ghosal 等](https://arxiv.org/abs/2607.05255v1)给出了渐近下界及至 30 阶的有限构造。[IRSI](https://irsi.ai/records.html#circle) 和 [de Winter](https://github.com/JoostdeWinter/minmax-arena-records/blob/c7c8adfa1affedf55bed407e9a6f78f785a017a2/no-four-on-a-circle/README.md)已有对称禁忌搜索的先例。三次成功运行不能证明某一启发式能提高成功率。
@@ -48,6 +50,8 @@ python3 verify_all.py
 **Hazenix** · 中南大学 · [ORCID 0009-0004-4953-1512](https://orcid.org/0009-0004-4953-1512)
 
 Hazenix 负责选题、提出初始研究思路和指导研究方向。OpenAI Codex 设计算法、编写并运行搜索程序、推导证明、编写验证器、查阅文献、制图和撰写修订文稿，主要记录模型为 GPT-6.3 Astra。多个 AI 代理分别复核了研究结果，尚未经人类同行评审。
+
+v1.0.1 软件与数据已存档至 Zenodo，版本 DOI 为 [10.5281/zenodo.25746756](https://doi.org/10.5281/zenodo.25746756)。存档保留了包括原版论文在内的全部 5 份发布文件。
 
 [软件与数据引用](CITATION.cff) · [版本下载](https://github.com/Hazenix/no-four-on-a-circle/releases) · [许可说明](LICENSING.md) · [来源与署名](NOTICE.md)
 
