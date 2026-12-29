@@ -1,0 +1,391 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,tikz}
+\usepackage[a4paper,margin=26mm,top=24mm,bottom=26mm]{geometry}
+\usepackage{microtype}
+\definecolor{pine}{HTML}{00675F}
+\definecolor{clay}{HTML}{B34017}
+\usepackage[colorlinks,allcolors=pine,pdfauthor={},pdftitle={Three lower bounds for the Erdos-Purdy no-four-on-a-circle problem}]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newcommand{\grid}{G_n}
+\newcommand{\pair}{J_n}
+\newcommand{\pathcode}[1]{\texttt{#1}}
+\setlength{\parindent}{1.2em}
+\raggedbottom
+\makeatletter
+\let\tableinput\@@input
+\makeatother
+\begin{document}
+\begin{center}
+{\large\scshape Research note\quad\textcolor{pine}{Version 1.0.0, 29 December 2026}}\par\medskip
+{\LARGE\bfseries Three lower bounds for the Erd\H{o}s--Purdy\\[2pt]
+no-four-on-a-circle problem}\par
+\end{center}
+\begin{abstract}
+We give subsets of the $32$, $33$ and $48$ square grids with $62$, $64$
+and $90$ points, respectively, meeting every circle and every line in at
+most three points. Each exceeds the corresponding archived MinMax Arena
+construction by one point. For each of three specified search states we
+also certify that its nearest admissible set of the same size is unique.
+The last example separates two local tasks. Deleting four points breaks
+all six existing violations, but the minimum number of
+replacements preserving the size is six.
+\end{abstract}
+
+\section{The finite bounds}
+Write $\grid=\{0,\ldots,n-1\}^2$ and call a set \emph{admissible} if
+it contains no four points on a common circle or line. Three collinear
+points are allowed. Circles may have arbitrary real centres and radii.
+Let $f(n)$ be the maximum size of such a set in $\grid$.
+Thiele~\cite{thiele} proved $f(n)\le\lfloor(5n-3)/2\rfloor$ for $n\ge2$.
+Ghosal et al.~\cite{ghosal} give $f(n)\ge 2n-o(n)$ and report
+AlphaEvolve constructions through order $30$. Their separate table row
+for isosceles trapezia and lines addresses a weaker restriction.
+
+\begin{proposition}\label{prop:main}
+$f(32)\ge62$, $f(33)\ge64$ and $f(48)\ge90$.
+\end{proposition}
+The witnesses $T_n$ are pictured below and specified in the appendix.
+On 29 December 2026 the P104 export~\cite{arena} listed Joost
+de Winter at orders 32 and 33 and joegun at order 48.
+Each construction here gains one point over the corresponding entry.
+Gaps of 16, 17 and 28 remain to the indicated upper bounds. We make
+no claim of worldwide priority.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrrr}
+\toprule
+$n$ & P104 & $|T_n|$ & Thiele bound & Quadruples & Violations\\
+\midrule
+\tableinput bounds.tex
+\bottomrule
+\end{tabular}
+\caption{Finite bounds and exhaustive integer checks.}\label{tab:bounds}
+\end{table}
+\begin{figure}[ht]
+\centering
+\input{plots}
+\caption{Orders 32, 33 and 48 from left to right. Squares mark sites
+inserted in the last exchange. The origin is at the upper left.
+Scalable plates accompany the note in \pathcode{docs/figures}.}
+\end{figure}
+
+\section{Verification and symmetry}
+\begin{proof}[Proof of Proposition~\ref{prop:main}]
+For each listed representative include its image under the half-turn
+$\pair(x,y)=(n-1-x,n-1-y)$. The resulting lists contain the stated
+numbers of distinct sites of $\grid$. For every four distinct sites
+form the matrix with rows
+\[
+                       (x,\ y,\ x^2+y^2,\ 1).
+\]
+A vanishing determinant is equivalent to a nontrivial relation
+$ax+by+c(x^2+y^2)+d=0$ at all four sites. If $c=0$ the relation
+defines a line. Otherwise completing squares gives a circle, with
+positive radius since the sites are distinct. Conversely either
+incidence supplies such a relation. Subtracting the last row and
+expanding the remaining $3$ by $3$ determinant gives the zero counts
+in Table~\ref{tab:bounds} over all $\binom{|T_n|}{4}$ choices.
+The appendix gives stand-alone integer code for this computation.
+\end{proof}
+
+An independent check places the first of four points at the origin
+and writes the others as $u,v,w$. Put $A=u_xv_y-u_yv_x$.
+If $A=0$ check $u_xw_y=u_yw_x$. Otherwise the circle through $0,u,v$
+has equation
+\[
+ A\|w\|^2=(\|u\|^2 v_y-\|v\|^2 u_y)w_x+
+             (\|v\|^2 u_x-\|u\|^2 v_x)w_y .
+\]
+Indeed substitution gives equality at the three defining points and
+$A\ne0$ ensures uniqueness. Both checks use unbounded integers.
+A third program expands complementary minors in signed 64-bit arithmetic.
+For $n\le50$ even the sum of absolute products in the determinant
+expansion is at most $24\cdot49^2\cdot(2\cdot49^2)$. The checks agree
+also on all three invalid predecessors in Section~\ref{sec:repair}.
+
+\paragraph{Why pairs?}
+An admissible set of at least six lattice sites has no nonidentity
+Euclidean symmetry other than a possible half-turn. Every isometry
+preserving the set fixes its centroid. A reflection has at most three
+sites on its axis. Two off-axis pairs have the same perpendicular
+bisector. If their midpoints coincide they are collinear, and otherwise
+the perpendicular bisector of the segment joining one site from each
+pair intersects the axis at a common circle centre. Thus at most one
+off-axis pair is possible. A rotation has finite order since the orbit
+of a noncentral site is finite. Order at least four gives a forbidden
+orbit, and rotation through $120^\circ$ or $240^\circ$ cannot map a
+nonzero integer difference vector to an integer vector. This leaves
+only order two. This does not force optimizers to be symmetric.
+
+The same perpendicular bisector argument proves the stated upper
+bound~\cite{thiele,ghosal}. No two horizontal pairs can have the
+same sum of $x$-coordinates. There are $2n-3$ possible sums. If
+$r_y$ counts sites in row $y$, then for any admissible $T$,
+$2|T|-3n\le\sum_y\binom{r_y}{2}\le2n-3$.
+
+\paragraph{Inclusion maximality.}
+For each unused site $p$ we counted the triples of $T_n$ making a
+forbidden quadruple with $p$. All minima are positive. In particular
+each set is maximal under inclusion. At order 48 the only sites
+attaining the minimum are $(0,11)$ and $(47,36)$. This finite test
+is separate from constructing a single infinite set with $\Omega(n)$ points
+in $G_n$ for all sufficiently large $n$~\cite{extensible}.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & Unused sites & Minimum & Maximum & Sum over sites\\
+\midrule
+\tableinput extension.tex
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\section{Finding the sets}
+The IRSI records~\cite{irsi} and de Winter's account~\cite{winter}
+document half-turn symmetry and tabu search. De Winter also used
+incremental conflict counts and restarts. Our searches start with
+random opposite pairs, excluding the centre at order 33.
+The validity of Proposition~\ref{prop:main}
+is independent of the search.
+
+\paragraph{Scoring exchanges.}
+For fixed distinct $A,B$, group other grid sites $C$ by the value
+\[
+   \frac{(A-C)\cdot(B-C)}{\det(A-C,B-C)}
+\]
+with a separate class for zero denominators. This is the cotangent
+of the directed angle subtended by $AB$, so equality for $C,D$
+detects a common circle by the inscribed angle theorem and its converse.
+The exceptional class detects a line. For $n\le50$ the cross product
+has magnitude at most $49^2$, twice the largest possible triangle
+area in the square. Distinct finite ratios therefore differ by at
+least $49^{-4}$. Multiplication by $2^{23}>49^4$ and truncation
+towards zero separate them, since a nonzero ratio already has
+magnitude at least $49^{-2}$.
+
+Index the resulting forbidden
+quadruples by their orbits under $\pair$, charging one unit per
+fully selected orbit. Distinct orbits with the same support retain
+their multiplicities. If $E$ is the score and $F$ the number of
+selected quadruples fixed as sets, the raw count is $2E-F$.
+
+For a label $p$ representing a pair $\{z,J_n(z)\}$ let $s_p$ count orbits containing that label
+with every other label selected. Define $s_{pq}$ for orbits containing
+both labels with all other labels selected. Removing $p$ eliminates
+$s_p$ orbits and adding an unused $q$ then introduces $s_q-s_{pq}$.
+This gives the incremental change $s_q-s_{pq}-s_p$.
+The walk keeps a short tabu history. When $1\le E\le4$ the smaller
+instances admit an additional test for a repair replacing one or two
+pairs. Under the same score threshold the order-48
+search can remove three pairs and insert six
+individual sites. A violated orbit supplies a first pair to delete,
+branching over its labels. Testing the remaining two deletions for
+coverage and checking the insertions allows a repair that breaks
+symmetry, although the successful repair preserves it. A history
+filter may skip states. These are heuristic searches.
+
+\paragraph{Ordering ties at order 48.}
+The input consists of 2,906 inadmissible sets, with $2,76,80,2748$
+sets having $1,2,3,4$ violations respectively. One row augments
+joegun's 89 sites~\cite{arena} by $(37,34)$. The others come from
+earlier searches. None supplies a starting board. Over all eight
+square isometries the largest intersection with $T_{48}$ has size 20.
+For a chosen subsample, use four orientations per set modulo the
+half-turn. Each of the $M$ oriented examples contains 45 labels.
+Let $f_i,f_{ij}$ count examples containing $i$, respectively both
+$i$ and $j$. For distinct labels set
+\[
+ H_{ij}=\operatorname{round}\!\left(100\log
+       \frac{f_{ij}+5}{44 f_i f_j/(45M)+5}\right).
+\]
+The winning run uses the full model every third 4,096-step window.
+The intervening windows use a rotating selection from four fixed
+half-samples, each drawn without replacement. For tied primary moves
+the rule maximizes
+\[
+ 25(3s_p+r(q)-r(p))+
+ \sum_{i\in P\setminus\{p\}}(H_{iq}-H_{ip})+3(a_p-a_q),
+\]
+where $P$ is the selected label set, $r(x,y)=
+\lfloor ((2x+1-n)^2+(2y+1-n)^2)/128\rfloor$ and occupancy $a_i$
+counts selections sampled every 32 steps with integer halving at each
+window boundary. The fallback scan can choose at random.
+Floating-point rounding here affects ordering only. These runs do
+not isolate a causal benefit of the ranking rule.
+
+\clearpage
+\section{The last exchanges}\label{sec:repair}
+From $T_n$ reconstruct the previous state $S_n$ by reversing the
+following exchanges. Each listed site stands for both it and its
+opposite. The arrows point from $S_n$ to $T_n$.
+\[
+\begin{array}{rcl}
+ n=32\quad (5,10)&\longrightarrow&(8,11)\\
+ n=33\quad (20,6),(19,13)&\longrightarrow&(10,5),(12,6)\\
+ n=48\quad (0,3),(47,7),(45,19)&\longrightarrow&(23,14),(0,19),(0,22)
+\end{array}
+\]
+\begin{proposition}
+Among admissible sets $T$ of size $|S_n|$ in $\grid$, $T_n$ uniquely
+minimizes $|S_n\setminus T|$, with minimum $2,4,6$ respectively.
+The minimum numbers of sites hitting every forbidden quadruple in
+$S_n$ are $2,4,4$ respectively.
+\end{proposition}
+\begin{proof}[Computer-assisted proof]
+Use absolute coordinates, with no symmetry restriction or identification.
+The determinant test gives $4,8,6$ forbidden quadruples in $S_n$.
+Take the following forbidden sets and their half-turn images.
+For each order these $2,4,4$ sets, respectively, are pairwise disjoint.
+\[
+\begin{array}{rll}
+32 & (31,1),(26,5),(31,25),(26,21)\\
+33 & (23,0),(19,3),(20,6),(25,6) & (0,4),(14,4),(13,19),(1,19)\\
+48 & (14,0),(6,9),(3,16),(2,28) & (38,2),(0,40),(19,39),(37,21)
+\end{array}
+\]
+The deleted sites hit all violations. At order 48 the pairs represented by $(47,7)$ and
+$(45,19)$ alone suffice. This proves the hitting numbers.
+
+For each $p\in\grid\setminus S_n$ make a list of the old forbidden
+quadruples and all triples of $S_n$ forming a forbidden quadruple with
+$p$. Then $p$ can be added to $S_n\setminus D$ precisely when $D$
+hits this list. Enumerate such $D$ up to the indicated exchange size
+and append $p$ to bucket $L_D$. To enumerate, take an unhit edge
+and branch according to the first available member deleted from it,
+excluding earlier members from subsequent choices. Each feasible
+deletion belongs to exactly one branch. Once all edges are hit,
+enumerate every subset of the remaining available sites within the
+remaining budget. This includes nonminimal hitting sets.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrrr}
+\toprule
+$n$ & $d=|D|$ & $L_D\ne\varnothing$ & $\max |L_D|$ & $|L_D|\ge d$ & Completions\\
+\midrule
+\tableinput distance.tex
+\bottomrule
+\end{tabular}
+\caption{Nonempty insertion lists within the exchange radius.}\label{tab:distance}
+\end{table}
+Columns three and five of Table~\ref{tab:distance} count deletion
+sets. Smaller positive distances omitted from the table have no
+nonempty buckets. For a competing admissible set $U$ of the same size
+put $D=S_n\setminus U$ and $I=U\setminus S_n$. Then
+$|D|=|I|=d>0$ and $I\subseteq L_D$. Individual eligibility need
+not imply joint compatibility. But for each $n$ only one bucket
+across all tested distances is large enough, with exactly $d$ sites. The admissible
+set in Proposition~\ref{prop:main} realizes that choice.
+\end{proof}
+
+At order 48 the extra removal of the pair containing $(0,3)$ matters
+even after all old violations have been hit. Keeping that site would
+block the insertion of $(0,19)$ because these points and the retained
+$(3,6),(3,16)$ lie on $(x+5)^2+(y-11)^2=89$.
+An algorithm that only fills vacancies after inclusion-minimal
+deletions misses this nearest repair.
+
+\clearpage
+\section{Computation and limits}
+These single-process C++17 runs used Apple Clang 16.0.0 and libc++
+180100 on arm64 macOS. Restarts are zero-based. Step counts exchanges
+within the last restart. Wall time and peak RSS exclude prior trials
+and training file preparation.
+\begin{center}\small
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$ & Seed & Restart & Step & Exchanges & Seconds & MiB\\
+\midrule
+\tableinput bench.tex
+\bottomrule
+\end{tabular}
+\end{center}
+
+The supplement contains the frozen sources and inputs. Run
+\pathcode{python3 verify\_all.py} to check all six point lists,
+\pathcode{python3 verify/experiments.py} to repeat the local enumerations
+and training audit using a C++17 compiler with unsigned 128-bit
+integers. A separate enumeration, \pathcode{python3 verify/buckets.py},
+uses integer square roots to list the intersections of each circle
+with grid columns, handles lines separately and checks the insertion
+lists. Run these commands from the project root with assertions enabled.
+
+Use \pathcode{python3 reproduce.py} to replay all searches from their
+master seeds and compare the final files byte for byte. The order-32
+predecessor was recorded on replay. The order-33 run wrote it directly.
+The order-48 diagnostic \pathcode{python3 reproduce.py
+48 --trace} isolates restart 225 and checks its predecessor. It keeps the original master
+seed to reconstruct the training subsamples. Random permutations and
+floating-point functions can vary across C++ libraries.
+
+A useful next experiment would compare
+two- and three-pair repairs on the same collection of held-out states,
+measuring completions per unit of CPU time. The three cases give no success-rate estimate.
+
+\paragraph{Acknowledgements and disclosure.}
+We thank the maintainers of the public data sources and acknowledge
+de Winter and joegun for the comparison sets. The second
+training row is adapted from joegun's P104 answer, reordered with one
+point added, under CC BY 4.0. OpenAI Codex (primary recorded model
+GPT-6.3 Astra) developed and ran search programs, investigated proofs,
+wrote verification code, checked sources, prepared figures and drafted
+and revised the text. Separate AI agents checked the mathematics,
+implementation and prior work. This is not independent human peer review.
+Project report and data (CC BY 4.0): \href{https://github.com/Hazenix/no-four-on-a-circle}{Hazenix/no-four-on-a-circle}.
+
+\begingroup
+\footnotesize\raggedright
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+
+\clearpage
+\appendix
+\section{Coordinates and an integer check}
+Each row group below lists one representative of each opposite pair.
+Include both $(x,y)$ and $(n-1-x,n-1-y)$ for every entry. Axes increase
+rightwards and downwards. There is no centre point at order 33.
+\begin{center}
+\begin{tabular}{rl}
+\toprule
+$n$ & Representatives\\
+\midrule
+\tableinput coords.tex
+\bottomrule
+\end{tabular}
+\end{center}
+
+The following Python code uses only the standard library. Supply one
+row group as a list of ordered pairs, inserting commas between lines.
+Use Python 3.9 or later with assertions enabled. When copying code,
+use the source file to preserve indentation.
+\begin{small}
+\begin{verbatim}
+from itertools import combinations
+from math import comb
+
+def check(n, representatives):
+    k = {32: 62, 33: 64, 48: 90}[n]
+    points = [(x, y) for x, y in representatives]
+    points += [(n-1-x, n-1-y) for x, y in points]
+    assert len(points) == len(set(points)) == k
+    assert all(type(t) is int and 0 <= t < n
+               for p in points for t in p)
+    rows = [(x, y, x*x+y*y) for x, y in points]
+    checked = bad = 0
+    for (a,b,c), (d,e,f), (g,h,i), (x,y,z) in combinations(rows, 4):
+        det = ((a-x)*((e-y)*(i-z) - (f-z)*(h-y))
+             - (b-y)*((d-x)*(i-z) - (f-z)*(g-x))
+             + (c-z)*((d-x)*(h-y) - (e-y)*(g-x)))
+        checked += 1
+        bad += (det == 0)
+    assert checked == comb(k, 4) and bad == 0
+    return checked, bad
+\end{verbatim}
+\end{small}
+This check does not depend on the
+assumption that a larger admissible set would have the same symmetry.
+\end{document}

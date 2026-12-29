@@ -1,0 +1,25 @@
+557845 4
+635376 8
+2555190 6
+557845 0
+635376 0
+2555190 0
+n 32 min 4 max 29 sum 13048 at (5,10) (26,21)
+old 4 outsiders 962 covers 1
+distance 1 nonempty 0 maxSites 0 enough 0 valid 0
+distance 2 nonempty 1 maxSites 2 enough 1 valid 1
+n 33 min 4 max 30 sum 14196 at (27,0) (5,16) (27,16) (5,32)
+old 8 outsiders 1025 covers 7
+distance 1 nonempty 0 maxSites 0 enough 0 valid 0
+distance 2 nonempty 0 maxSites 0 enough 0 valid 0
+distance 3 nonempty 0 maxSites 0 enough 0 valid 0
+distance 4 nonempty 7 maxSites 4 enough 1 valid 1
+n 48 min 1 max 31 sum 29158 at (0,11) (47,36)
+old 6 outsiders 2214 covers 34821
+distance 1 nonempty 0 maxSites 0 enough 0 valid 0
+distance 2 nonempty 0 maxSites 0 enough 0 valid 0
+distance 3 nonempty 0 maxSites 0 enough 0 valid 0
+distance 4 nonempty 2 maxSites 1 enough 0 valid 0
+distance 5 nonempty 454 maxSites 3 enough 0 valid 0
+distance 6 nonempty 34365 maxSites 6 enough 1 valid 1
+training classes 2906 violation histogram [(1, 2), (2, 76), (3, 80), (4, 2748)] max overlap 20

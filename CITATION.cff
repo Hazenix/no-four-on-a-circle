@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this software and data release using the project attribution below. See LICENSING.md for the separate terms for software and research material."
+title: "No four on a circle or a line: three lattice certificates and their search programs"
+type: software
+authors:
+  - name: "Hazenix"
+version: "1.0.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Hazenix/no-four-on-a-circle"
+url: "https://github.com/Hazenix/no-four-on-a-circle/releases/tag/v1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Point sets of sizes 62, 64 and 90 on square grids of orders 32, 33 and 48, with exact integer verification, search code and proofs of local repair distances."
+keywords:
+  - discrete geometry
+  - extremal combinatorics
+  - computational mathematics
+  - lattice points
+  - tabu search

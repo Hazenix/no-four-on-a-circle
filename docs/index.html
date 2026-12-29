@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore three explicit lower bounds for the Erdős–Purdy grid problem. Check every quadruple locally.">
+<title>No four on a circle or a line · Erdős–Purdy</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/points.js"></script>
+<script defer src="assets/explore.js"></script>
+<header>
+  <div class="brand"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 18h28" stroke="currentColor"/><g fill="currentColor"><circle cx="4" cy="18" r="3.4"/><circle cx="18" cy="4" r="3.4"/><circle cx="32" cy="18" r="3.4"/></g></svg>Erdős–Purdy</div>
+  <button id="lang">中文</button>
+</header>
+<main>
+  <h1 data-i="title">No four on a circle or a line</h1>
+  <p class="intro" data-i="intro"></p>
+  <div class="toolbar">
+    <div id="orders" role="group" aria-label="Grid">
+      <button data-n="32">32 × 32</button><button data-n="33">33 × 33</button><button data-n="48">48 × 48</button>
+    </div>
+    <button id="download" data-i="download"></button>
+  </div>
+  <div class="workspace">
+    <section class="plot">
+      <div class="plotbar"><span id="caption"></span><span id="cursor" dir="ltr"></span></div>
+      <div class="scroll"><svg id="plot" viewBox="-40 -40 1080 1080" role="group" aria-label="Grid"></svg></div>
+      <div class="plotbar"><span data-i="axes"></span><button id="zoom" aria-pressed="false" data-i="zoom"></button></div>
+    </section>
+    <aside>
+      <div class="readout">
+        <h2 id="total"></h2>
+        <p id="result"></p>
+        <button class="solid" id="verify" data-i="verify"></button>
+        <p id="checked" aria-live="polite"></p>
+      </div>
+      <section>
+        <h2 data-i="inspect"></h2>
+        <p data-i="choose"></p>
+        <div class="options">
+          <button id="example" data-i="example"></button>
+          <button id="line" data-i="line"></button>
+          <button id="pairs" data-i="pairs" aria-pressed="false"></button>
+          <button id="clear" data-i="clear"></button>
+        </div>
+        <div id="selection" aria-live="polite"></div>
+      </section>
+      <section>
+        <h2 data-i="exchange"></h2>
+        <div id="stages" role="group" aria-label="Repair">
+          <button data-step="0" data-i="before"></button>
+          <button data-step="1" data-i="remove"></button>
+          <button data-step="2" data-i="final"></button>
+        </div>
+        <p id="reason"></p>
+        <button id="violation" hidden></button>
+      </section>
+    </aside>
+  </div>
+  <details>
+    <summary data-i="list"></summary>
+    <p data-i="keyboard"></p>
+    <div id="coords"></div>
+  </details>
+  <details>
+    <summary data-i="proof"></summary>
+    <p data-i="proofBody"></p>
+    <p data-i="scope"></p>
+  </details>
+</main>
+<footer><a href="https://github.com/Hazenix/no-four-on-a-circle">GitHub</a><span data-i="offline"></span><a href="figures/overview.svg" data-i="plate"></a></footer>
+<noscript>Enable JavaScript to run the checker. <a href="figures/overview.svg">Static plots</a></noscript>
+</html>

@@ -1,0 +1,503 @@
+{
+  "data/solutions/n32-k62.json": {
+    "sha256": "0ed8969a35900184d4e9faa60c0d42d3d99509670ee633256386d68d0a3082ab",
+    "determinant": {
+      "n": 32,
+      "size": 62,
+      "checked": 557845,
+      "violations": 0,
+      "valid": true,
+      "conflicts": []
+    },
+    "geometry": {
+      "valid": true,
+      "checked": 557845,
+      "violations": 0,
+      "circles": 0,
+      "lines": 0,
+      "first": null
+    }
+  },
+  "data/solutions/n33-k64.json": {
+    "sha256": "22a0022e0c88111748228ba0c2e06eabc249b9480708581ebd2cc2f1b771de3a",
+    "determinant": {
+      "n": 33,
+      "size": 64,
+      "checked": 635376,
+      "violations": 0,
+      "valid": true,
+      "conflicts": []
+    },
+    "geometry": {
+      "valid": true,
+      "checked": 635376,
+      "violations": 0,
+      "circles": 0,
+      "lines": 0,
+      "first": null
+    }
+  },
+  "data/solutions/n48-k90.json": {
+    "sha256": "d208c561dda7f518d4bb085718ff593684af6f78c354e1040b19a20699bd33ab",
+    "determinant": {
+      "n": 48,
+      "size": 90,
+      "checked": 2555190,
+      "violations": 0,
+      "valid": true,
+      "conflicts": []
+    },
+    "geometry": {
+      "valid": true,
+      "checked": 2555190,
+      "violations": 0,
+      "circles": 0,
+      "lines": 0,
+      "first": null
+    }
+  },
+  "data/predecessors/n32-k62.json": {
+    "sha256": "0df7bc0425532a39284d6aad9ebbaee0176dba8c3237717cb86af49f5199cc9f",
+    "determinant": {
+      "n": 32,
+      "size": 62,
+      "checked": 557845,
+      "violations": 4,
+      "valid": false,
+      "conflicts": [
+        [
+          [
+            31,
+            1
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            26,
+            21
+          ]
+        ],
+        [
+          [
+            0,
+            30
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        [
+          [
+            29,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            26,
+            21
+          ]
+        ]
+      ]
+    },
+    "geometry": {
+      "valid": false,
+      "checked": 557845,
+      "violations": 4,
+      "circles": 4,
+      "lines": 0,
+      "first": {
+        "kind": "circle",
+        "points": [
+          [
+            31,
+            1
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            26,
+            21
+          ]
+        ]
+      }
+    }
+  },
+  "data/predecessors/n33-k64.json": {
+    "sha256": "9d3beba4d787f28f74ee69452d509dcc62b6827902df050c70b8077ce0ac81aa",
+    "determinant": {
+      "n": 33,
+      "size": 64,
+      "checked": 635376,
+      "violations": 8,
+      "valid": false,
+      "conflicts": [
+        [
+          [
+            23,
+            0
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            25,
+            6
+          ]
+        ],
+        [
+          [
+            9,
+            32
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            7,
+            26
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            1,
+            19
+          ]
+        ],
+        [
+          [
+            32,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            31,
+            13
+          ]
+        ],
+        [
+          [
+            25,
+            5
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            17,
+            17
+          ]
+        ],
+        [
+          [
+            7,
+            27
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        [
+          [
+            20,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            15,
+            23
+          ]
+        ],
+        [
+          [
+            12,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      ]
+    },
+    "geometry": {
+      "valid": false,
+      "checked": 635376,
+      "violations": 8,
+      "circles": 8,
+      "lines": 0,
+      "first": {
+        "kind": "circle",
+        "points": [
+          [
+            23,
+            0
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            25,
+            6
+          ]
+        ]
+      }
+    }
+  },
+  "data/predecessors/n48-k90.json": {
+    "sha256": "e0ce1df98beca5709697e8bb989daf4f42872d91281ebab016da4b31a52f5274",
+    "determinant": {
+      "n": 48,
+      "size": 90,
+      "checked": 2555190,
+      "violations": 6,
+      "valid": false,
+      "conflicts": [
+        [
+          [
+            14,
+            0
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            2,
+            28
+          ]
+        ],
+        [
+          [
+            33,
+            47
+          ],
+          [
+            41,
+            38
+          ],
+          [
+            44,
+            31
+          ],
+          [
+            45,
+            19
+          ]
+        ],
+        [
+          [
+            38,
+            2
+          ],
+          [
+            0,
+            40
+          ],
+          [
+            19,
+            39
+          ],
+          [
+            37,
+            21
+          ]
+        ],
+        [
+          [
+            9,
+            45
+          ],
+          [
+            47,
+            7
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            10,
+            26
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            0,
+            40
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        [
+          [
+            47,
+            44
+          ],
+          [
+            46,
+            41
+          ],
+          [
+            47,
+            7
+          ],
+          [
+            44,
+            31
+          ]
+        ]
+      ]
+    },
+    "geometry": {
+      "valid": false,
+      "checked": 2555190,
+      "violations": 6,
+      "circles": 6,
+      "lines": 0,
+      "first": {
+        "kind": "circle",
+        "points": [
+          [
+            14,
+            0
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            2,
+            28
+          ]
+        ]
+      }
+    }
+  }
+}
